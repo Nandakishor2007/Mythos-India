@@ -12,14 +12,22 @@ function decodeAudioUriComponent() {
     }
     next();
   };
+
   return {
     name: "decode-audio-uri-component",
-    configureServer(server) { server.middlewares.use(middleware); },
-    configurePreviewServer(server) { server.middlewares.use(middleware); },
+    configureServer(server) {
+      server.middlewares.use(middleware);
+    },
+    configurePreviewServer(server) {
+      server.middlewares.use(middleware);
+    },
   };
 }
 
+const isGitHubPages =
+  process.env.GITHUB_PAGES === "true" || process.env.DEPLOY_TARGET === "gh-pages";
+
 export default defineConfig({
-  base: "/Mythos-India/",
+  base: isGitHubPages ? "/Mythos-India/" : "/",
   plugins: [react(), decodeAudioUriComponent()],
 });
