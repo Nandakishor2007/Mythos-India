@@ -24,7 +24,10 @@ export default function App() {
   const [lang, setLang] = useState(loadStoredLang);
   const [hasEntered, setHasEntered] = useState(false);
   const [showEntrance, setShowEntrance] = useState(true);
+  const [storyTransition, setStoryTransition] = useState(false);
+
   const curtainTimerRef = useRef(null);
+  const storyTransitionTimerRef = useRef(null);
 
   const [bookmarks, setBookmarks] = useState(() => {
     try {
@@ -73,6 +76,7 @@ export default function App() {
 
   useEffect(() => () => {
     if (curtainTimerRef.current) clearTimeout(curtainTimerRef.current);
+    if (storyTransitionTimerRef.current) clearTimeout(storyTransitionTimerRef.current);
   }, []);
 
   // Lock background scroll cleanly when Entrance Curtain, Story Reader, or Archive is open
@@ -89,6 +93,14 @@ export default function App() {
       document.body.style.overflow = '';
     };
   }, [isOverlayOpen, showEntrance]);
+
+  const triggerSmokeTransition = () => {
+    setStoryTransition(true);
+    if (storyTransitionTimerRef.current) clearTimeout(storyTransitionTimerRef.current);
+    storyTransitionTimerRef.current = setTimeout(() => {
+      setStoryTransition(false);
+    }, 950);
+  };
 
   const handleEnterCurtain = () => {
     setHasEntered(true);
@@ -121,10 +133,12 @@ export default function App() {
   };
 
   const handleOpenStory = (id) => {
+    triggerSmokeTransition();
     setOpenStoryId(id);
   };
 
   const handleCloseStory = () => {
+    triggerSmokeTransition();
     setOpenStoryId(null);
   };
 
@@ -178,7 +192,12 @@ export default function App() {
       )}
 
       {hasEntered && (
-        <div className="stage-enter-reveal">
+        <div
+          className="stage-enter-reveal"
+          style={{
+            display: openStoryId ? 'none' : 'block',
+          }}
+        >
           <SpatialJourney
             activeIndex={activeSceneIndex}
             onChangeActiveIndex={setActiveSceneIndex}
@@ -197,17 +216,26 @@ export default function App() {
       )}
 
       {openStoryId && (
-        <EditorialStoryView
-          chronicleId={openStoryId}
-          lang={lang}
-          onToggleLang={handleToggleLang}
-          mistMode={mistMode}
-          onToggleMistMode={() => setMistMode((v) => !v)}
-          isBookmarked={bookmarks.includes(openStoryId)}
-          onToggleBookmark={toggleBookmark}
-          onSelectChronicle={handleOpenStory}
-          onClose={handleCloseStory}
-        />
+        <div className="story-reader-enter">
+          <EditorialStoryView
+            chronicleId={openStoryId}
+            lang={lang}
+            onToggleLang={handleToggleLang}
+            mistMode={mistMode}
+            onToggleMistMode={() => setMistMode((v) => !v)}
+            isBookmarked={bookmarks.includes(openStoryId)}
+            onToggleBookmark={toggleBookmark}
+            onSelectChronicle={handleOpenStory}
+            onClose={handleCloseStory}
+          />
+        </div>
+      )}
+
+      {storyTransition && (
+        <div className="smoke-transition-veil" aria-hidden="true">
+          <div className="smoke-plume smoke-plume--primary" />
+          <div className="smoke-plume smoke-plume--secondary" />
+        </div>
       )}
 
       {archiveTab && (
