@@ -14,7 +14,7 @@ function getSecondaryEditorialImage(item, lang) {
   if (item.state === 'Kerala' || item.state === 'കേരളം' || item.category === 'kerala') {
     if (item.id === 'kalliyankattu-neeli') {
       return {
-        src: '/assets/kerala-monsoon-forest.jpg',
+        src: `${import.meta.env.BASE_URL}assets/kerala-monsoon-forest.jpg`,
         caption: isMl
           ? 'തെക്കൻ കേരളത്തിലെ മഴമൂടിയ പശ്ചിമഘട്ട വനപാതകളും മഞ്ഞും.'
           : 'Monsoon canopy and mist-covered Western Ghats trails of southern Kerala.',
@@ -22,21 +22,21 @@ function getSecondaryEditorialImage(item, lang) {
     }
     if (item.id === 'kadamattathu-kathanar') {
       return {
-        src: '/assets/nalukettu-rain.jpg',
+        src: `${import.meta.env.BASE_URL}assets/nalukettu-rain.jpg`,
         caption: isMl
           ? 'മൺസൂൺ മഴയ്ക്ക് കീഴിലെ പരമ്പരാഗത കേരളീയ ദാരുവാസ്തുവിദ്യ.'
           : 'Traditional Kerala timber architecture sheltered beneath monsoon rain.',
       };
     }
     return {
-      src: '/assets/nilavilakku-lamp.jpg',
+      src: `${import.meta.env.BASE_URL}assets/nilavilakku-lamp.jpg`,
       caption: isMl
         ? 'കേരളത്തിലെ കാവുകളിലും ക്ഷേത്രങ്ങളിലും സന്ധ്യയ്ക്ക് തെളിയിക്കുന്ന നിലവിളക്ക്.'
         : 'Traditional brass nilavilakku lamp lit at twilight in Kerala sanctuaries.',
     };
   }
   return {
-    src: '/assets/hero-temple-forest.jpg',
+    src: `${import.meta.env.BASE_URL}assets/hero-temple-forest.jpg`,
     caption: isMl
       ? 'സന്ധ്യാമഞ്ഞിലൂടെ തെളിയുന്ന പുരാതന കൽപ്പടവുകൾ.'
       : 'Ancient stone steps emerging through twilight mist.',

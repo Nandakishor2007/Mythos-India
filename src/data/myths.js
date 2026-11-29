@@ -15,8 +15,8 @@ const UNIQUE_BEINGS = MYTHICAL_BEINGS.filter((b) =>
     ? {
         ...b,
         title: 'Yakshi (Ancient Grove Spirits)',
-        heroImage: '/assets/vindhya-yaksha.jpg',
-        portraitImage: '/assets/vindhya-yaksha.jpg',
+        heroImage: `${import.meta.env.BASE_URL}assets/vindhya-yaksha.jpg`,
+        portraitImage: `${import.meta.env.BASE_URL}assets/vindhya-yaksha.jpg`,
       }
     : b
 );
@@ -48,7 +48,7 @@ export const PROLOGUE_SCENE = {
   region: 'India',
   title: 'Enter the World of Myths',
   hook: 'Walk quietly through monsoon forests, forgotten desert citadels, and oral ballads kept alive beside brass oil lamps.',
-  heroImage: '/assets/hero-temple-forest.jpg',
+  heroImage: `${import.meta.env.BASE_URL}assets/hero-temple-forest.jpg`,
   sceneMood: 'temple',
   ml: PROLOGUE_ML,
 };

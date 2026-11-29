@@ -12,8 +12,8 @@ export const KERALA_LEGENDS = [
     category: 'kerala',
     traditionType: 'Oral Ballad & Shrine Tradition',
     era: 'Medieval Travancore Cycle',
-    heroImage: '/assets/neeli-forest-bg.jpg',
-    portraitImage: '/assets/neeli-portrait.jpg',
+    heroImage: `${import.meta.env.BASE_URL}assets/neeli-forest-bg.jpg`,
+    portraitImage: `${import.meta.env.BASE_URL}assets/neeli-portrait.jpg`,
     summary:
       'Kalliyankattu Neeli stands as Kerala’s supreme archetype of the tragic Yakshi—feared along moonlit palm roads yet venerated as an ancestral guardian of wronged women.',
     chapters: [
@@ -120,8 +120,8 @@ export const KERALA_LEGENDS = [
     category: 'kerala',
     traditionType: 'Church Heritage & Mystic Folklore',
     era: '9th Century Roots / 17th Century Folklore Cycle',
-    heroImage: '/assets/kadamattom-church-bg.jpg',
-    portraitImage: '/assets/kathanar-portrait.jpg',
+    heroImage: `${import.meta.env.BASE_URL}assets/kadamattom-church-bg.jpg`,
+    portraitImage: `${import.meta.env.BASE_URL}assets/kathanar-portrait.jpg`,
     summary:
       'Bridging Kerala’s ancient St. Thomas Christian heritage with indigenous Western Ghats mysticism, Kadamattathu Kathanar stands among India’s most beloved folkloric defenders against sorcery and restless spirits.',
     chapters: [
@@ -208,8 +208,8 @@ export const KERALA_LEGENDS = [
     category: 'kerala',
     traditionType: 'Agrarian Folklore & Social History',
     era: 'Pre-20th Century Valluvanad',
-    heroImage: '/assets/odiyan.jpg',
-    portraitImage: '/assets/odiyan.jpg',
+    heroImage: `${import.meta.env.BASE_URL}assets/odiyan.jpg`,
+    portraitImage: `${import.meta.env.BASE_URL}assets/odiyan.jpg`,
     summary:
       'Feared across unlit agrarian paths of Palakkad and Valluvanad, the Odiyan embodies shapeshifting Odividya sorcery alongside dark memories of feudal landlord rivalries.',
     chapters: [
@@ -270,8 +270,8 @@ export const KERALA_LEGENDS = [
     category: 'kerala',
     traditionType: 'Folklore & Living Ritual Worship',
     era: 'Ancient to Living Tradition',
-    heroImage: '/assets/chathan.jpg',
-    portraitImage: '/assets/chathan.jpg',
+    heroImage: `${import.meta.env.BASE_URL}assets/chathan.jpg`,
+    portraitImage: `${import.meta.env.BASE_URL}assets/chathan.jpg`,
     summary:
       'Both capricious household poltergeist and revered guardian deity of Thrissur Kalari temples and North Malabar Theyyam, Chathan embodies Kerala’s non-binary view of spirit power.',
     chapters: [
@@ -323,8 +323,8 @@ export const KERALA_LEGENDS = [
     category: 'kerala',
     traditionType: 'Folk Healing & Crossroads Lore',
     era: 'Pre-Modern Rural Kerala',
-    heroImage: '/assets/marutha.jpg',
-    portraitImage: '/assets/marutha.jpg',
+    heroImage: `${import.meta.env.BASE_URL}assets/marutha.jpg`,
+    portraitImage: `${import.meta.env.BASE_URL}assets/marutha.jpg`,
     summary:
       'Born at liminal midnight junctions and monsoon fever seasons, Marutha reveals how rural Kerala transformed dread of epidemic illness into rhythmic Kalam healing art.',
     chapters: [
@@ -376,8 +376,8 @@ export const KERALA_LEGENDS = [
     category: 'kerala',
     traditionType: 'Vedic Archetype Localized in Kerala',
     era: 'Classical to Medieval Kerala',
-    heroImage: '/assets/gandharvan.jpg',
-    portraitImage: '/assets/gandharvan.jpg',
+    heroImage: `${import.meta.env.BASE_URL}assets/gandharvan.jpg`,
+    portraitImage: `${import.meta.env.BASE_URL}assets/gandharvan.jpg`,
     summary:
       'Vedic heavenly singers reimagined in Kerala as luminous nocturnal visitors drawn to music, sandalwood mist, and moonlit courtyards.',
     chapters: [
@@ -428,8 +428,8 @@ export const KERALA_LEGENDS = [
     category: 'kerala',
     traditionType: 'Living Sacred & Ecological Heritage',
     era: 'Ancient to Living Present',
-    heroImage: '/assets/naga-kavu.jpg',
-    portraitImage: '/assets/naga-kavu.jpg',
+    heroImage: `${import.meta.env.BASE_URL}assets/naga-kavu.jpg`,
+    portraitImage: `${import.meta.env.BASE_URL}assets/naga-kavu.jpg`,
     summary:
       'Behind moss-covered granite Nagas in Mannarasala and thousands of Sarpa Kavus lies India’s oldest ecological covenant uniting spirituality and forest preservation.',
     chapters: [
@@ -480,8 +480,8 @@ export const KERALA_LEGENDS = [
     category: 'kerala',
     traditionType: 'Philosophical Oral Epic',
     era: 'Classical Legend Cycle',
-    heroImage: '/assets/panthirukulam-river.jpg',
-    portraitImage: '/assets/panthirukulam-river.jpg',
+    heroImage: `${import.meta.env.BASE_URL}assets/panthirukulam-river.jpg`,
+    portraitImage: `${import.meta.env.BASE_URL}assets/panthirukulam-river.jpg`,
     summary:
       'Kerala’s profound parable of human unity—tracing twelve diverse communities back to a single wandering scholar and his outcaste wife along the Bharatapuzha.',
     chapters: [

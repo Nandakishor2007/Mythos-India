@@ -9,7 +9,7 @@ export default function MoodImage({
   alt,
   className = '',
   style = {},
-  fallbackSrc = '/assets/hero-temple-forest.jpg',
+  fallbackSrc = `${import.meta.env.BASE_URL}assets/hero-temple-forest.jpg`,
 }) {
   const [currentSrc, setCurrentSrc] = useState(src);
   const [failed, setFailed] = useState(false);

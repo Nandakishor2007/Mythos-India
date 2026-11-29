@@ -12,8 +12,8 @@ export const MYTHICAL_BEINGS = [
     category: 'beings',
     traditionType: 'Vedic, Jain, Buddhist & Folk Tradition',
     era: '3rd Century BCE to Living Folklore',
-    heroImage: '/assets/neeli-portrait.jpg',
-    portraitImage: '/assets/neeli-portrait.jpg',
+    heroImage: `${import.meta.env.BASE_URL}assets/neeli-portrait.jpg`,
+    portraitImage: `${import.meta.env.BASE_URL}assets/neeli-portrait.jpg`,
     summary:
       'One of India’s oldest nature-spirit archetypes—evolving from sunlit stone guardians at Sanchi Stupa to Kerala’s chilling midnight Yakshis.',
     chapters: [
@@ -56,8 +56,8 @@ export const MYTHICAL_BEINGS = [
     category: 'beings',
     traditionType: 'Vedic & Classical Myth',
     era: 'Vedic Antiquity',
-    heroImage: '/assets/gandharvan.jpg',
-    portraitImage: '/assets/gandharvan.jpg',
+    heroImage: `${import.meta.env.BASE_URL}assets/gandharvan.jpg`,
+    portraitImage: `${import.meta.env.BASE_URL}assets/gandharvan.jpg`,
     summary:
       'Guardians of celestial Soma and authors of Gandharva Veda music, revered across epics and sung gently in Kerala’s Pulluvan rituals.',
     chapters: [
@@ -100,8 +100,8 @@ export const MYTHICAL_BEINGS = [
     category: 'beings',
     traditionType: 'Vedic, Puranic & Temple Iconography',
     era: 'Vedic to Classical Temple Era',
-    heroImage: '/assets/konark-sun.jpg',
-    portraitImage: '/assets/konark-sun.jpg',
+    heroImage: `${import.meta.env.BASE_URL}assets/konark-sun.jpg`,
+    portraitImage: `${import.meta.env.BASE_URL}assets/konark-sun.jpg`,
     summary:
       'Emerging from the Samudra Manthana ocean of milk, Apsaras—Rambha, Urvashi, Menaka, Tilottama—embody rhythmic grace across Indian sculpture and epic drama.',
     chapters: [
@@ -143,8 +143,8 @@ export const MYTHICAL_BEINGS = [
     category: 'beings',
     traditionType: 'Pan-Indian Living Sacred Tradition',
     era: 'Pre-Vedic to Living Present',
-    heroImage: '/assets/naga-kavu.jpg',
-    portraitImage: '/assets/naga-kavu.jpg',
+    heroImage: `${import.meta.env.BASE_URL}assets/naga-kavu.jpg`,
+    portraitImage: `${import.meta.env.BASE_URL}assets/naga-kavu.jpg`,
     summary:
       'From cosmic Shesha upholding the universe and Vasuki coiled around Mount Mandara to Kerala’s Mannarasala groves, Nagas bridge earth, water, and ancestral wisdom.',
     chapters: [
@@ -187,8 +187,8 @@ export const MYTHICAL_BEINGS = [
     category: 'beings',
     traditionType: 'Epic & Puranic Mythology',
     era: 'Vedic & Epic Antiquity',
-    heroImage: '/assets/himalayan-deodar.jpg',
-    portraitImage: '/assets/himalayan-deodar.jpg',
+    heroImage: `${import.meta.env.BASE_URL}assets/himalayan-deodar.jpg`,
+    portraitImage: `${import.meta.env.BASE_URL}assets/himalayan-deodar.jpg`,
     summary:
       'Far richer than simple monsters, India’s Rakshasas span brilliant scholars like Ravana, noble warriors like Ghatotkacha, and revered forest goddesses like Manali’s Hadimba Devi.',
     chapters: [
@@ -230,8 +230,8 @@ export const MYTHICAL_BEINGS = [
     category: 'beings',
     traditionType: 'Classical Sanskrit & Folk Lore',
     era: '1st Millennium CE Onward',
-    heroImage: '/assets/vetala-banyan.jpg',
-    portraitImage: '/assets/vetala-banyan.jpg',
+    heroImage: `${import.meta.env.BASE_URL}assets/vetala-banyan.jpg`,
+    portraitImage: `${import.meta.env.BASE_URL}assets/vetala-banyan.jpg`,
     summary:
       'Unlike European vampires driven by hunger, India’s Vetala animates unclaimed corpses to interrogate human law, justice, and moral courage.',
     chapters: [
@@ -272,8 +272,8 @@ export const MYTHICAL_BEINGS = [
     category: 'beings',
     traditionType: 'Moral Folklore & Temple Lore',
     era: 'Medieval to Modern Oral Tradition',
-    heroImage: '/assets/nalukettu-rain.jpg',
-    portraitImage: '/assets/nalukettu-rain.jpg',
+    heroImage: `${import.meta.env.BASE_URL}assets/nalukettu-rain.jpg`,
+    portraitImage: `${import.meta.env.BASE_URL}assets/nalukettu-rain.jpg`,
     summary:
       'A uniquely Indian mythic archetype: the spirit of a brilliant scholar who died without passing on sacred knowledge or abused learning for ego.',
     chapters: [

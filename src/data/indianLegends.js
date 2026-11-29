@@ -13,8 +13,8 @@ export const INDIAN_LEGENDS = [
     category: 'haunted',
     traditionType: 'Oral Curse & Architectural History',
     era: '16th–18th Century',
-    heroImage: '/assets/bhangarh-fort.jpg',
-    portraitImage: '/assets/bhangarh-fort.jpg',
+    heroImage: `${import.meta.env.BASE_URL}assets/bhangarh-fort.jpg`,
+    portraitImage: `${import.meta.env.BASE_URL}assets/bhangarh-fort.jpg`,
     summary:
       'Founded in 1573 CE and eerily abandoned after the late 18th century, Bhangarh’s roofless palaces carry legends of a violated ascetic shadow and an enchanted perfume bottle.',
     chapters: [
@@ -66,8 +66,8 @@ export const INDIAN_LEGENDS = [
     category: 'haunted',
     traditionType: 'Desert Oral History & Clan Legend',
     era: 'Early 19th Century',
-    heroImage: '/assets/kuldhara-ruins.jpg',
-    portraitImage: '/assets/kuldhara-ruins.jpg',
+    heroImage: `${import.meta.env.BASE_URL}assets/kuldhara-ruins.jpg`,
+    portraitImage: `${import.meta.env.BASE_URL}assets/kuldhara-ruins.jpg`,
     summary:
       'Once a prosperous desert oasis engineered by ingenious Paliwal Brahmin water-harvesters, Kuldhara stands deserted in golden sandstone silence after a mysterious midnight exodus.',
     chapters: [
@@ -117,8 +117,8 @@ export const INDIAN_LEGENDS = [
     category: 'haunted',
     traditionType: 'Maratha History & Urban Folklore',
     era: '1773 CE Onward',
-    heroImage: '/assets/maharashtra-fort.jpg',
-    portraitImage: '/assets/maharashtra-fort.jpg',
+    heroImage: `${import.meta.env.BASE_URL}assets/maharashtra-fort.jpg`,
+    portraitImage: `${import.meta.env.BASE_URL}assets/maharashtra-fort.jpg`,
     summary:
       'Built in 1732 as the grand seat of the Maratha Peshwas, Shaniwar Wada’s tragic 1773 palace assassination birthed Maharashtra’s most haunting full-moon legend.',
     chapters: [
@@ -168,8 +168,8 @@ export const INDIAN_LEGENDS = [
     category: 'haunted',
     traditionType: 'Tantric Manuscript Heritage & Folk Lore',
     era: 'Medieval Kamarupa / Ahom Era',
-    heroImage: '/assets/mayong-brahmaputra.jpg',
-    portraitImage: '/assets/mayong-brahmaputra.jpg',
+    heroImage: `${import.meta.env.BASE_URL}assets/mayong-brahmaputra.jpg`,
+    portraitImage: `${import.meta.env.BASE_URL}assets/mayong-brahmaputra.jpg`,
     summary:
       'Known across eastern India as a mythic capital of jadu-mantra, Mayong preserves centuries-old sanchi-pat bark manuscripts alongside dramatic tales of invisibility and snake-charming.',
     chapters: [
@@ -221,8 +221,8 @@ export const INDIAN_LEGENDS = [
     category: 'ancient',
     traditionType: 'Classical Sanskrit Frame-Tale',
     era: '11th Century Compilations (Older Oral Roots)',
-    heroImage: '/assets/vetala-banyan.jpg',
-    portraitImage: '/assets/vetala-banyan.jpg',
+    heroImage: `${import.meta.env.BASE_URL}assets/vetala-banyan.jpg`,
+    portraitImage: `${import.meta.env.BASE_URL}assets/vetala-banyan.jpg`,
     summary:
       'Immortalized in Somadeva’s Kathasaritsagara and Baital Pachisi, King Vikramaditya’s midnight dialogue with a philosopher-spirit stands among India’s greatest supernatural epics.',
     chapters: [
@@ -274,8 +274,8 @@ export const INDIAN_LEGENDS = [
     category: 'ancient',
     traditionType: 'Maritime Folklore & Underwater Archaeology',
     era: '7th–8th Century Pallava Era',
-    heroImage: '/assets/mahabalipuram-shore.jpg',
-    portraitImage: '/assets/mahabalipuram-shore.jpg',
+    heroImage: `${import.meta.env.BASE_URL}assets/mahabalipuram-shore.jpg`,
+    portraitImage: `${import.meta.env.BASE_URL}assets/mahabalipuram-shore.jpg`,
     summary:
       'Standing against Coromandel surf, the Pallava Shore Temple anchors one of India’s rare legends corroborated by underwater archaeological discoveries.',
     chapters: [
@@ -324,8 +324,8 @@ export const INDIAN_LEGENDS = [
     category: 'ancient',
     traditionType: 'Living Possession Ritual & Oral Paddanas',
     era: 'Ancient to Living Present',
-    heroImage: '/assets/bhoota-kola.jpg',
-    portraitImage: '/assets/bhoota-kola.jpg',
+    heroImage: `${import.meta.env.BASE_URL}assets/bhoota-kola.jpg`,
+    portraitImage: `${import.meta.env.BASE_URL}assets/bhoota-kola.jpg`,
     summary:
       'Close cultural sibling to northern Kerala’s Theyyam, Tulunadu’s nocturnal Bhoota Kola transforms forest spirits like Panjurli and Koragajja into village judges.',
     chapters: [
@@ -374,8 +374,8 @@ export const INDIAN_LEGENDS = [
     category: 'ancient',
     traditionType: 'Temple Engineering Lore & Epic Memory',
     era: '16th Century Vijayanagara Era',
-    heroImage: '/assets/andhra-lepakshi.jpg',
-    portraitImage: '/assets/andhra-lepakshi.jpg',
+    heroImage: `${import.meta.env.BASE_URL}assets/andhra-lepakshi.jpg`,
+    portraitImage: `${import.meta.env.BASE_URL}assets/andhra-lepakshi.jpg`,
     summary:
       'Set atop Kurma Saila tortoise hill, Veerabhadra Temple blends 16th-century Vijayanagara fresco artistry with the mystery of its suspended stone pillar.',
     chapters: [
@@ -424,8 +424,8 @@ export const INDIAN_LEGENDS = [
     category: 'ancient',
     traditionType: 'Oral Epic & Phad Scroll Painting',
     era: '14th Century Roots',
-    heroImage: '/assets/pabuji-marwar.jpg',
-    portraitImage: '/assets/pabuji-marwar.jpg',
+    heroImage: `${import.meta.env.BASE_URL}assets/pabuji-marwar.jpg`,
+    portraitImage: `${import.meta.env.BASE_URL}assets/pabuji-marwar.jpg`,
     summary:
       'Sung all night by Bhopa musicians playing the bowed ravanahatha, Pabuji Rathore’s epic unites pastoral camel-herders across the Thar desert.',
     chapters: [
@@ -465,8 +465,8 @@ export const INDIAN_LEGENDS = [
     category: 'ancient',
     traditionType: 'Syncretic Forest Folklore & Bonbibi Johuranama',
     era: 'Medieval Delta Tradition to Present',
-    heroImage: '/assets/bengal-terracotta.jpg',
-    portraitImage: '/assets/bengal-terracotta.jpg',
+    heroImage: `${import.meta.env.BASE_URL}assets/bengal-terracotta.jpg`,
+    portraitImage: `${import.meta.env.BASE_URL}assets/bengal-terracotta.jpg`,
     summary:
       'In the shifting mangrove tides of Bengal, Hindu and Muslim honey-collectors stand side by side before Bonbibi shrines, honoring her truce with the tiger-lord Dakshin Rai.',
     chapters: [
@@ -507,8 +507,8 @@ export const INDIAN_LEGENDS = [
     category: 'ancient',
     traditionType: 'Artisan Tragedy & Maritime Legend',
     era: '13th Century Eastern Ganga Dynasty',
-    heroImage: '/assets/konark-sun.jpg',
-    portraitImage: '/assets/konark-sun.jpg',
+    heroImage: `${import.meta.env.BASE_URL}assets/konark-sun.jpg`,
+    portraitImage: `${import.meta.env.BASE_URL}assets/konark-sun.jpg`,
     summary:
       'Built c. 1250 CE as Surya’s 24-wheeled granite chariot, Konark inspired both sailors’ tales of magnetic spires and the moving Odia ballad of young Dharmapada.',
     chapters: [
@@ -549,8 +549,8 @@ export const INDIAN_LEGENDS = [
     category: 'ancient',
     traditionType: 'Epic Tradition & Mithila Devotion',
     era: 'Epic Antiquity',
-    heroImage: '/assets/mithila-hermitage.jpg',
-    portraitImage: '/assets/mithila-hermitage.jpg',
+    heroImage: `${import.meta.env.BASE_URL}assets/mithila-hermitage.jpg`,
+    portraitImage: `${import.meta.env.BASE_URL}assets/mithila-hermitage.jpg`,
     summary:
       'One of India’s revered Panchakanya, Ahalya bridges Valmiki’s austere Sanskrit account with Mithila’s deeply moving folklore of petrification and grace.',
     chapters: [
@@ -591,8 +591,8 @@ export const INDIAN_LEGENDS = [
     category: 'ancient',
     traditionType: 'Puranic Mythology & Historical Asceticism',
     era: 'Antiquity to Present',
-    heroImage: '/assets/kashi-manikarnika.jpg',
-    portraitImage: '/assets/kashi-manikarnika.jpg',
+    heroImage: `${import.meta.env.BASE_URL}assets/kashi-manikarnika.jpg`,
+    portraitImage: `${import.meta.env.BASE_URL}assets/kashi-manikarnika.jpg`,
     summary:
       'Anchored by the Skanda Purana’s tale of Parvati’s fallen earring, Varanasi’s central ghat demystifies both mortality and misunderstood Aghor traditions.',
     chapters: [
